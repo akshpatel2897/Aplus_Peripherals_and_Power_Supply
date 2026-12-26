@@ -1,0 +1,24 @@
+DAY 2 - POWER SUPPLY SYSTEMS
+Dr. Patel's Dental Clinic, Satellite, Ahmedabad (fictional)
+Task 4: UPS Sizing Calculation
+
+Equipment                         Rated power
+Dell laptop charger               130 W (previously reported, label not reverified)
+External monitor                   30 W (assumed example)
+Wi-Fi router                       12 W (assumed example: 12 V x 1 A)
+
+Total load = 130 + 30 + 12 = 172 W
+Assumed power factor = 0.6
+Required VA = 172 / 0.6 = 286.67 VA
+Headroom = 25%
+Required capacity = 286.67 x 1.25 = 358.33 VA
+
+Available sizes: 600, 850, 1000, 1500 VA
+Selected UPS: 600 VA
+Minimum output watt rating with headroom: 172 x 1.25 = 215 W
+Verify the UPS output watt rating and desired runtime before purchase.
+
+Method note: Illustrative sizing using assumed monitor and router ratings,
+with faculty permission reported by the student. These are not measured or
+verified label readings. No equipment was opened. Actual ratings should
+be checked before applying this calculation to real equipment.

@@ -1,0 +1,44 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261226111647
+Username: DESKTOP-2I7RJ1K\Aksh Patel
+RunAs User: DESKTOP-2I7RJ1K\Aksh Patel
+Configuration Name: 
+Machine: DESKTOP-2I7RJ1K (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 22484
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\camera_fault_log.txt
+PS C:\Users\Admin\Desktop\peripheral_troubleshooting> Get-PnpDevice -Class Camera
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+OK         Camera          Integrated Webcam                                                                USB\VID_...
+OK         Camera          Integrated Webcam                                                                USB\VID_...
+
+
+PS C:\Users\Admin\Desktop\peripheral_troubleshooting> devmgmt.msc
+PS C:\Users\Admin\Desktop\peripheral_troubleshooting> Get-PnpDevice -Class Camera
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+Error      Camera          Integrated Webcam                                                                USB\VID_...
+OK         Camera          Integrated Webcam                                                                USB\VID_...
+
+
+PS C:\Users\Admin\Desktop\peripheral_troubleshooting> Get-PnpDevice -Class Camera
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+OK         Camera          Integrated Webcam                                                                USB\VID_...
+OK         Camera          Integrated Webcam                                                                USB\VID_...
+
+

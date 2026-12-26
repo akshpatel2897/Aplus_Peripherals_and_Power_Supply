@@ -1,0 +1,24 @@
+Day 3 - Task 2: Print Queue Troubleshooting
+Fictional client: Sai Coaching Classes, Vadodara
+Retrospective report based on observed screenshots; not a native PowerShell transcript.
+
+Printer: Microsoft Print to PDF
+Test documents: fee_receipt_002.txt, fee_receipt_003.txt, fee_receipt_004.txt
+
+Observed: All three documents produced PDF files, including on the second attempt.
+
+Observed command: Get-PrintJob -PrinterName "Microsoft Print to PDF"
+Result: No jobs displayed.
+
+Observed command: Get-Printer -Name "Microsoft Print to PDF" | Format-List Name,PrinterStatus
+Name: Microsoft Print to PDF
+PrinterStatus: Paused
+
+Observed command: Get-Service Spooler
+Status: Running
+Name: Spooler
+DisplayName: Print Spooler
+
+Conclusion: The printer was observed paused, but the three waiting jobs could not be reproduced. No queued jobs were available to remove. The reason was not established. Task requirement remains incomplete.
+
+Restoration instructions: Uncheck Pause Printing in the printer queue, verify printer status and empty queue, and end the PowerShell transcript. Restoration has not yet been verified.

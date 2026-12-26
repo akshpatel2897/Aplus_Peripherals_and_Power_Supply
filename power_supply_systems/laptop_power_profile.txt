@@ -1,0 +1,23 @@
+DAY 2 - POWER SUPPLY SYSTEMS
+Task 1: Laptop Power Profile
+Laptop: Dell Precision 3560
+Report date: 24 December 2026
+
+AC ADAPTER
+Brand: Dell
+Model: HA130PM170
+Input: 100-240 V AC
+Output: 20 V DC, 6.5 A
+Rated output power: 20 x 6.5 = 130 W
+Source: previously recorded adapter specifications, accepted by user; original label not independently rechecked.
+
+BATTERY
+Model: DELL 1K2CF12
+Design capacity: 62,366 mWh
+Full charge capacity: 34,504 mWh
+Cycle count: Not available
+Battery health: 34,504 / 62,366 x 100 = 55.32%
+Battery wear: (62,366 - 34,504) / 62,366 x 100 = 44.68%
+Source: Windows battery_report.html
+
+Conclusion: Battery retains approximately 55.32% of original design capacity. Adapter rated output is not measured wall power consumption.

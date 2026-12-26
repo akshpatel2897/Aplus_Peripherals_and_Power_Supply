@@ -1,0 +1,28 @@
+﻿Kalpana Cyber Cafe - Surat
+Day 5 - macOS Information Sheet
+Method: Apple Official Documentation
+
+Command: sw_vers (documented, not tested)
+Product Name: macOS (documented, not tested)
+Product Version: Depends on installed macOS (documented, not tested)
+Build Version: Not measured (documented, not tested)
+
+Command: system_profiler SPSoftwareDataType SPHardwareDataType (documented, not tested)
+
+System Version: Device dependent (documented, not tested)
+Kernel Version: Not measured (documented, not tested)
+Computer Name: Not measured (documented, not tested)
+Username: REDACTED (documented, not tested)
+Model Name: Apple Mac (documented, not tested)
+Model Identifier: Device dependent (documented, not tested)
+Processor: Apple silicon or Intel (documented, not tested)
+Memory: Device dependent (documented, not tested)
+Startup Disk: Device dependent (documented, not tested)
+Serial Number: REDACTED (documented, not tested)
+
+Sources:
+https://support.apple.com/guide/system-information/welcome/mac
+https://support.apple.com/en-in/102767
+
+No physical Mac was tested.
+No macOS installation or virtualization was performed.
